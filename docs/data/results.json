@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:52:20Z",
+  "generated_at": "2026-12-04T17:35:52Z",
   "count": 9,
   "items": [
     {
@@ -19,8 +19,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Marvel: Darkhold Destiny",
       "release_date": "2027-04-09",
-      "market_price": 542.84,
-      "lowest_price": 499.83,
+      "market_price": 541.63,
+      "lowest_price": 499.79,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723266_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723266/marvel-darkhold-destiny-collector-booster-display"
     },
@@ -30,8 +30,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 441.92,
-      "lowest_price": 441.85,
+      "market_price": 441.84,
+      "lowest_price": 439.8,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
     },
@@ -47,24 +47,13 @@
       "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
     },
     {
-      "id": 714370,
-      "name": "My Hero Academia Special Booster - Booster Box",
-      "product_line": "Union Arena",
-      "set": "UE25BT: My Hero Academia Special Booster",
-      "release_date": "2026-12-11",
-      "market_price": 242.02,
-      "lowest_price": 119.98,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/714370_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/714370/my-hero-academia-special-booster-booster-box"
-    },
-    {
       "id": 716031,
       "name": "Persona 30th Anniversary Booster Box",
       "product_line": "Weiss Schwarz",
       "set": "Persona 30th Anniversary",
       "release_date": "2026-12-18",
       "market_price": 199.65,
-      "lowest_price": 199.55,
+      "lowest_price": 199.23,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716031_200w.jpg",
       "url": "https://www.tcgplayer.com/product/716031/persona-30th-anniversary-booster-box"
     },
@@ -80,12 +69,23 @@
       "url": "https://www.tcgplayer.com/product/735345/blazing-fist-booster-box"
     },
     {
+      "id": 714370,
+      "name": "My Hero Academia Special Booster - Booster Box",
+      "product_line": "Union Arena",
+      "set": "UE25BT: My Hero Academia Special Booster",
+      "release_date": "2026-12-11",
+      "market_price": 197.7,
+      "lowest_price": 109.91,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/714370_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/714370/my-hero-academia-special-booster-booster-box"
+    },
+    {
       "id": 735045,
       "name": "Flowing Fists Booster Box",
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 197.47,
+      "market_price": 183.36,
       "lowest_price": 165.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
@@ -96,7 +96,7 @@
       "product_line": "Dragon Ball Super: Fusion World",
       "set": "Reach the God",
       "release_date": "2026-12-11",
-      "market_price": 159.86,
+      "market_price": 157.21,
       "lowest_price": 149.99,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/707521_200w.jpg",
       "url": "https://www.tcgplayer.com/product/707521/reach-the-god-booster-box"
