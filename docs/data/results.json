@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:35:18Z",
-  "count": 11,
+  "generated_at": "2026-12-07T22:20:51Z",
+  "count": 10,
   "items": [
     {
       "id": 723333,
@@ -8,8 +8,8 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 1316.32,
-      "lowest_price": 1289.8,
+      "market_price": 1314.98,
+      "lowest_price": 1284.57,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723333_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723333/disney-lorcana-into-the-inkdark-collector-booster-display"
     },
@@ -19,8 +19,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Marvel: Darkhold Destiny",
       "release_date": "2027-04-09",
-      "market_price": 535.15,
-      "lowest_price": 499.71,
+      "market_price": 536.88,
+      "lowest_price": 499.68,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723266_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723266/marvel-darkhold-destiny-collector-booster-display"
     },
@@ -30,8 +30,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 441.61,
-      "lowest_price": 439.64,
+      "market_price": 441.39,
+      "lowest_price": 441.36,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
     },
@@ -41,8 +41,8 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 280.14,
-      "lowest_price": 246.75,
+      "market_price": 276.9,
+      "lowest_price": 244.19,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
     },
@@ -53,7 +53,7 @@
       "set": "OP19: Come In, World",
       "release_date": "2027-03-05",
       "market_price": 219.99,
-      "lowest_price": 219.99,
+      "lowest_price": 215.99,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/736730_200w.jpg",
       "url": "https://www.tcgplayer.com/product/736730/come-in-world-booster-box"
     },
@@ -64,7 +64,7 @@
       "set": "Persona 30th Anniversary",
       "release_date": "2026-12-18",
       "market_price": 199.65,
-      "lowest_price": 199.23,
+      "lowest_price": 150.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/716031_200w.jpg",
       "url": "https://www.tcgplayer.com/product/716031/persona-30th-anniversary-booster-box"
     },
@@ -86,7 +86,7 @@
       "set": "Story Booster 02",
       "release_date": "2027-01-15",
       "market_price": 189.99,
-      "lowest_price": 299.95,
+      "lowest_price": 275.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735951/story-booster-02-booster-box"
     },
@@ -96,21 +96,10 @@
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 177.67,
+      "market_price": 174.61,
       "lowest_price": 165.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
-    },
-    {
-      "id": 714370,
-      "name": "My Hero Academia Special Booster - Booster Box",
-      "product_line": "Union Arena",
-      "set": "UE25BT: My Hero Academia Special Booster",
-      "release_date": "2026-12-11",
-      "market_price": 158.11,
-      "lowest_price": 104.87,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/714370_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/714370/my-hero-academia-special-booster-booster-box"
     },
     {
       "id": 707521,
@@ -118,8 +107,8 @@
       "product_line": "Dragon Ball Super: Fusion World",
       "set": "Reach the God",
       "release_date": "2026-12-11",
-      "market_price": 157.0,
-      "lowest_price": 149.99,
+      "market_price": 161.64,
+      "lowest_price": 163.74,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/707521_200w.jpg",
       "url": "https://www.tcgplayer.com/product/707521/reach-the-god-booster-box"
     }
