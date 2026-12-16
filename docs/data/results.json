@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:00:41Z",
+  "generated_at": "2026-12-16T19:13:42Z",
   "count": 8,
   "items": [
     {
@@ -8,8 +8,8 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 1293.49,
-      "lowest_price": 1239.99,
+      "market_price": 1291.69,
+      "lowest_price": 1232.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723333_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723333/disney-lorcana-into-the-inkdark-collector-booster-display"
     },
@@ -30,10 +30,21 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 426.77,
-      "lowest_price": 422.94,
+      "market_price": 425.16,
+      "lowest_price": 420.98,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
+    },
+    {
+      "id": 735951,
+      "name": "Story Booster 02 Booster Box",
+      "product_line": "Dragon Ball Super: Fusion World",
+      "set": "Story Booster 02",
+      "release_date": "2027-01-15",
+      "market_price": 221.41,
+      "lowest_price": 279.99,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735951/story-booster-02-booster-box"
     },
     {
       "id": 723336,
@@ -41,7 +52,7 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 223.68,
+      "market_price": 219.88,
       "lowest_price": 184.95,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
@@ -56,17 +67,6 @@
       "lowest_price": 209.94,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/736730_200w.jpg",
       "url": "https://www.tcgplayer.com/product/736730/come-in-world-booster-box"
-    },
-    {
-      "id": 735951,
-      "name": "Story Booster 02 Booster Box",
-      "product_line": "Dragon Ball Super: Fusion World",
-      "set": "Story Booster 02",
-      "release_date": "2027-01-15",
-      "market_price": 217.62,
-      "lowest_price": 279.99,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/735951/story-booster-02-booster-box"
     },
     {
       "id": 735345,
@@ -85,8 +85,8 @@
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 168.86,
-      "lowest_price": 168.75,
+      "market_price": 168.69,
+      "lowest_price": 166.81,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
     }
