@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:49:36Z",
+  "generated_at": "2026-12-20T14:59:13Z",
   "count": 8,
   "items": [
     {
@@ -8,8 +8,8 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 1285.17,
-      "lowest_price": 1220.0,
+      "market_price": 1282.81,
+      "lowest_price": 1213.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723333_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723333/disney-lorcana-into-the-inkdark-collector-booster-display"
     },
@@ -20,7 +20,7 @@
       "set": "Marvel: Darkhold Destiny",
       "release_date": "2027-04-09",
       "market_price": 501.9,
-      "lowest_price": 489.49,
+      "lowest_price": 489.43,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723266_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723266/marvel-darkhold-destiny-collector-booster-display"
     },
@@ -30,8 +30,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 421.82,
-      "lowest_price": 419.94,
+      "market_price": 421.42,
+      "lowest_price": 419.75,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
     },
@@ -58,17 +58,6 @@
       "url": "https://www.tcgplayer.com/product/736730/come-in-world-booster-box"
     },
     {
-      "id": 723336,
-      "name": "Disney Lorcana: Into the Inkdark Booster Box",
-      "product_line": "Disney Lorcana",
-      "set": "Into the Inkdark",
-      "release_date": "2027-02-05",
-      "market_price": 200.8,
-      "lowest_price": 179.95,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
-    },
-    {
       "id": 735345,
       "name": "Blazing Fist Booster Box",
       "product_line": "Gundam Card Game",
@@ -80,13 +69,24 @@
       "url": "https://www.tcgplayer.com/product/735345/blazing-fist-booster-box"
     },
     {
+      "id": 723336,
+      "name": "Disney Lorcana: Into the Inkdark Booster Box",
+      "product_line": "Disney Lorcana",
+      "set": "Into the Inkdark",
+      "release_date": "2027-02-05",
+      "market_price": 190.17,
+      "lowest_price": 179.95,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
+    },
+    {
       "id": 735045,
       "name": "Flowing Fists Booster Box",
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 167.78,
-      "lowest_price": 164.07,
+      "market_price": 166.94,
+      "lowest_price": 163.26,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
     }
