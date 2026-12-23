@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:23:27Z",
+  "generated_at": "2026-12-23T16:10:43Z",
   "count": 9,
   "items": [
     {
@@ -20,7 +20,7 @@
       "set": "Marvel: Darkhold Destiny",
       "release_date": "2027-04-09",
       "market_price": 499.3,
-      "lowest_price": 489.27,
+      "lowest_price": 489.21,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723266_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723266/marvel-darkhold-destiny-collector-booster-display"
     },
@@ -30,8 +30,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 419.08,
-      "lowest_price": 417.22,
+      "market_price": 415.49,
+      "lowest_price": 416.93,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
     },
@@ -41,8 +41,8 @@
       "product_line": "Dragon Ball Super: Fusion World",
       "set": "Story Booster 02",
       "release_date": "2027-01-15",
-      "market_price": 237.9,
-      "lowest_price": 294.9,
+      "market_price": 240.28,
+      "lowest_price": 294.8,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735951/story-booster-02-booster-box"
     },
@@ -74,7 +74,7 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 187.91,
+      "market_price": 186.29,
       "lowest_price": 178.79,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
@@ -86,7 +86,7 @@
       "set": "Dawn of Terror",
       "release_date": "2027-01-22",
       "market_price": 169.99,
-      "lowest_price": 169.99,
+      "lowest_price": null,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/738942_200w.jpg",
       "url": "https://www.tcgplayer.com/product/738942/dawn-of-terror-booster-box"
     },
@@ -96,8 +96,8 @@
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 165.75,
-      "lowest_price": 162.18,
+      "market_price": 165.67,
+      "lowest_price": 161.5,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
     }
