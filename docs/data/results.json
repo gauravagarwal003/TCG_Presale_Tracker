@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T19:38:41Z",
-  "count": 5,
+  "generated_at": "2026-12-29T16:54:02Z",
+  "count": 10,
   "items": [
     {
       "id": 723333,
@@ -8,10 +8,21 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 1170.77,
+      "market_price": 1166.45,
       "lowest_price": 1175.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723333_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723333/disney-lorcana-into-the-inkdark-collector-booster-display"
+    },
+    {
+      "id": 723266,
+      "name": "Marvel: Darkhold Destiny - Collector Booster Display",
+      "product_line": "Magic: The Gathering",
+      "set": "Marvel: Darkhold Destiny",
+      "release_date": "2027-04-09",
+      "market_price": 496.19,
+      "lowest_price": 488.84,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723266_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/723266/marvel-darkhold-destiny-collector-booster-display"
     },
     {
       "id": 733554,
@@ -19,8 +30,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 412.48,
-      "lowest_price": 412.48,
+      "market_price": 412.51,
+      "lowest_price": 412.45,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
     },
@@ -36,15 +47,59 @@
       "url": "https://www.tcgplayer.com/product/735951/story-booster-02-booster-box"
     },
     {
+      "id": 733408,
+      "name": "Extra Booster: East Blue Box",
+      "product_line": "One Piece Card Game",
+      "set": "EB06: Extra Booster East Blue",
+      "release_date": "2027-01-29",
+      "market_price": 251.27,
+      "lowest_price": 239.0,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733408_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/733408/extra-booster-east-blue-box"
+    },
+    {
+      "id": 736730,
+      "name": "Come In, World Booster Box",
+      "product_line": "One Piece Card Game",
+      "set": "OP19: Come In, World",
+      "release_date": "2027-03-05",
+      "market_price": 216.66,
+      "lowest_price": 207.75,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/736730_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/736730/come-in-world-booster-box"
+    },
+    {
+      "id": 735345,
+      "name": "Blazing Fist Booster Box",
+      "product_line": "Gundam Card Game",
+      "set": "Blazing Fist",
+      "release_date": "2027-01-29",
+      "market_price": 195.34,
+      "lowest_price": 182.98,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735345_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735345/blazing-fist-booster-box"
+    },
+    {
       "id": 723336,
       "name": "Disney Lorcana: Into the Inkdark Booster Box",
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 178.45,
-      "lowest_price": 174.94,
+      "market_price": 177.34,
+      "lowest_price": 174.85,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
+    },
+    {
+      "id": 738942,
+      "name": "Dawn of Terror - Booster Box",
+      "product_line": "Hellbreak",
+      "set": "Dawn of Terror",
+      "release_date": "2027-01-22",
+      "market_price": 174.99,
+      "lowest_price": 179.99,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/738942_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/738942/dawn-of-terror-booster-box"
     },
     {
       "id": 735045,
@@ -52,8 +107,8 @@
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 164.44,
-      "lowest_price": 160.45,
+      "market_price": 163.79,
+      "lowest_price": 160.08,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
     }
