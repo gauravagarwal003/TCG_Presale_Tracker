@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T17:00:54Z",
-  "count": 12,
+  "generated_at": "2027-01-02T15:56:16Z",
+  "count": 6,
   "items": [
     {
       "id": 723333,
@@ -8,8 +8,8 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 1157.38,
-      "lowest_price": 1218.9,
+      "market_price": 1163.43,
+      "lowest_price": 3371.81,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723333_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723333/disney-lorcana-into-the-inkdark-collector-booster-display"
     },
@@ -19,8 +19,8 @@
       "product_line": "Magic: The Gathering",
       "set": "Marvel: Darkhold Destiny",
       "release_date": "2027-04-09",
-      "market_price": 494.88,
-      "lowest_price": 488.63,
+      "market_price": 493.99,
+      "lowest_price": 488.55,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723266_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723266/marvel-darkhold-destiny-collector-booster-display"
     },
@@ -30,32 +30,10 @@
       "product_line": "Magic: The Gathering",
       "set": "Nauctis: The Sunken Realm",
       "release_date": "2027-02-05",
-      "market_price": 424.58,
-      "lowest_price": 422.67,
+      "market_price": 451.59,
+      "lowest_price": 478.41,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733554_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733554/nauctis-the-sunken-realm-collector-booster-display"
-    },
-    {
-      "id": 739589,
-      "name": "Enter: Naruto Uzumaki Booster Box",
-      "product_line": "Naruto Card Game",
-      "set": "NT01: Enter: Naruto Uzumaki",
-      "release_date": "2027-06-25",
-      "market_price": 300.0,
-      "lowest_price": null,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/739589_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/739589/enter-naruto-uzumaki-booster-box"
-    },
-    {
-      "id": 739553,
-      "name": "Super Awakening Booster Box",
-      "product_line": "Dragon Ball Super: Fusion World",
-      "set": "Super Awakening",
-      "release_date": "2027-03-12",
-      "market_price": 299.89,
-      "lowest_price": 299.88,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/739553_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/739553/super-awakening-booster-box"
     },
     {
       "id": 735951,
@@ -63,54 +41,10 @@
       "product_line": "Dragon Ball Super: Fusion World",
       "set": "Story Booster 02",
       "release_date": "2027-01-15",
-      "market_price": 264.87,
+      "market_price": 266.8,
       "lowest_price": 294.0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735951/story-booster-02-booster-box"
-    },
-    {
-      "id": 733408,
-      "name": "Extra Booster: East Blue Box",
-      "product_line": "One Piece Card Game",
-      "set": "EB06: Extra Booster East Blue",
-      "release_date": "2027-01-29",
-      "market_price": 248.18,
-      "lowest_price": 238.89,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/733408_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/733408/extra-booster-east-blue-box"
-    },
-    {
-      "id": 736730,
-      "name": "Come In, World Booster Box",
-      "product_line": "One Piece Card Game",
-      "set": "OP19: Come In, World",
-      "release_date": "2027-03-05",
-      "market_price": 215.83,
-      "lowest_price": 207.69,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/736730_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/736730/come-in-world-booster-box"
-    },
-    {
-      "id": 735345,
-      "name": "Blazing Fist Booster Box",
-      "product_line": "Gundam Card Game",
-      "set": "Blazing Fist",
-      "release_date": "2027-01-29",
-      "market_price": 193.75,
-      "lowest_price": 185.99,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735345_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/735345/blazing-fist-booster-box"
-    },
-    {
-      "id": 738942,
-      "name": "Dawn of Terror - Booster Box",
-      "product_line": "Hellbreak",
-      "set": "Dawn of Terror",
-      "release_date": "2027-01-22",
-      "market_price": 174.99,
-      "lowest_price": 179.99,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/738942_200w.jpg",
-      "url": "https://www.tcgplayer.com/product/738942/dawn-of-terror-booster-box"
     },
     {
       "id": 723336,
@@ -118,8 +52,8 @@
       "product_line": "Disney Lorcana",
       "set": "Into the Inkdark",
       "release_date": "2027-02-05",
-      "market_price": 173.99,
-      "lowest_price": 172.21,
+      "market_price": 173.48,
+      "lowest_price": 169.88,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/723336_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723336/disney-lorcana-into-the-inkdark-booster-box"
     },
@@ -129,8 +63,8 @@
       "product_line": "Pokemon",
       "set": "ME07: Flowing Fists",
       "release_date": "2027-02-06",
-      "market_price": 163.84,
-      "lowest_price": 163.78,
+      "market_price": 163.35,
+      "lowest_price": 163.15,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/735045_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735045/flowing-fists-booster-box"
     }
